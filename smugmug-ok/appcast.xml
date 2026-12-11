@@ -1,0 +1,24 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>SmugMug下載都ok</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Fri, 11 Dec 2026 21:28:54 +0800</pubDate>
+            <link>https://imokahhhh.com/smugmug-ok</link>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>SmugMug下載都ok 1.0</h2>
+<ul>
+  <li>第一個正式版本。貼上 SmugMug 相簿網址就自動讀取，一次可以貼很多本。</li>
+  <li>一律下載原尺寸、原始檔名，下載完逐張核對寬高與檔案大小。</li>
+  <li>每本相簿存成一個資料夾，用相簿名稱命名；已經有的照片會跳過，中斷了再按一次就能續傳。</li>
+  <li>Dock 圖示下方有進度條，完成時播放提示音並自動打開資料夾。</li>
+  <li>自動更新：有新版本時自己下載安裝，下載照片時不會打斷。</li>
+</ul>
+]]></description>
+            <enclosure url="https://imokahhhh.com/smugmug-ok/downloads/SmugMugOK-1.0.dmg" length="1789154" type="application/octet-stream" sparkle:edSignature="s9BasYccRBoE/V+0wv8BinGqYovW/vvazb0VZ3LMve56ZCd+IEIwYJwJNIxoLalNuO0wpbstlexZkXGQsQc8DA=="/>
+        </item>
+    </channel>
+</rss>
