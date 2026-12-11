@@ -1,0 +1,25 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>SubtitleStudio</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Fri, 11 Dec 2026 22:30:21 +0800</pubDate>
+            <link>https://imokahhhh.com/subtitle-studio</link>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>字幕工作室 1.0</h2>
+<ul>
+  <li>第一個公開版本。把影片或音檔拖進來，自動抽出語音、上傳 ElevenLabs 辨識，斷句後存成 SRT。</li>
+  <li>一次可以丟很多個檔案，在背景依序處理；完成後 SRT 存在原檔旁邊，並在 Finder 選好。</li>
+  <li>簡轉繁並改成台灣用語，中英數字之間自動補空格，鏡頭焦段、型號、數字也會整理好。</li>
+  <li>可以調目標句長和空隙門檻，點一下立刻重新斷句。</li>
+  <li>全域字典：人名、常聽錯的字只要設定一次，所有專案都套用。</li>
+  <li>新增自動更新：有新版本時在背景下載，下次結束 App 時安裝。</li>
+</ul>
+]]></description>
+            <enclosure url="https://imokahhhh.com/subtitle-studio/downloads/SubtitleStudio-1.0.dmg" length="2853537" type="application/octet-stream" sparkle:edSignature="5yYxDMp2UZ9vBr8pF1lDBo8EbUYxKkPWjeULIvTEQHNJyyjQqlFswqqXoO5Ns3/MCajxdsLC+TkvmrgzlHrrBg=="/>
+        </item>
+    </channel>
+</rss>
