@@ -3,6 +3,22 @@
     <channel>
         <title>SmugMug下載都ok</title>
         <item>
+            <title>1.1</title>
+            <pubDate>Sat, 19 Dec 2026 20:32:45 +0800</pubDate>
+            <link>https://imokahhhh.com/smugmug-ok</link>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>SmugMug下載都ok 1.1</h2>
+<ul>
+  <li>可以選擇要不要替每本相簿建資料夾：取消勾選「建立相簿資料夾」，照片就直接存在你選的位置。</li>
+  <li>不建資料夾時，如果不同相簿有同名照片，會先提醒，不會互相蓋掉。</li>
+  <li>資料夾裡已有同名、但內容不同的檔案時，不會覆蓋，會列在問題裡。</li>
+</ul>
+]]></description>
+            <enclosure url="https://imokahhhh.com/smugmug-ok/downloads/SmugMugOK-1.1.dmg" length="1800959" type="application/octet-stream" sparkle:edSignature="MLaFGnyaUIJuDqXJAzwSeYAePa7buwTi0/RV14CpV5Y7srZo/cYF6DcEq1ucV8agW8DCd8kkXLQ1NGF76DBBCQ=="/>
+        </item>
+        <item>
             <title>1.0</title>
             <pubDate>Fri, 11 Dec 2026 21:28:54 +0800</pubDate>
             <link>https://imokahhhh.com/smugmug-ok</link>
