@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-AdrUJfUxnn9jY85+1AQkeV4gIhCxYVbsh9s7hfY/aIM=' 'sha256-KEzqYTyxEvItx40cIvSHsNbZSYAvcLwh083Zn8XVC4c='; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, nofollow">
+<title>字卡都ok 支援與隱私權政策</title>
+<meta name="description" content="字卡都ok 的使用說明、聯絡方式與隱私權政策。">
+<link rel="icon" href="icon-64.png" sizes="64x64">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#f6f3ee">
+<style>
+/* Hallmark · shape: Long Document (one column: contact, how to use, privacy policy) · genre: editorial · theme: custom (imokahhhh style, by request)
+ * nav: frosted bar, the app name and the language button · footer: studio name and the contact address · hero: app icon, app name, what the page is, last-updated date
+ * signature: the app icon beside its name · axes: light/system-sans/warm · posture: quiet · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H3 E4 S4 R4 V3 · weakest: V, a support and legal page carries only the app icon by design */
+/* waive 1: the user asked for Apple system type on these pages; the display face is the system face */
+/* waive 29: the frosted bar is the site's shared navigation, kept so every imokahhhh.com page reads as one site */
+/* waive 26b: the page has no form controls; the language button is the shared ok-i18n control and is never disabled */
+/* waive 58: a privacy policy must state every condition in full; words are cut per item, never by dropping a condition */
+:root {
+  color-scheme: light;
+  --color-paper: oklch(97.2% 0.006 82); --color-band: oklch(93.6% 0.011 76); --color-card: oklch(99% 0.004 82); --color-tile: oklch(90.5% 0.013 74);
+  --color-ink: oklch(19% 0.024 52); --color-ink-2: oklch(31% 0.018 54); --color-muted: oklch(46% 0.014 60); --color-hairline: oklch(83% 0.011 70);
+  --color-focus: var(--color-ink); --nav-glass: oklch(97.2% 0.006 82 / 0.8); --color-error: oklch(48% 0.15 30);
+  --veil: oklch(16% 0.02 52 / 0.5);
+  --ring: 0 0 0 1px oklch(19% 0.024 52 / 0.05);
+  --shadow-lift: 0 0 0 1px oklch(19% 0.024 52 / 0.06), 0 14px 30px -18px oklch(19% 0.024 52 / 0.35);
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang TC", "Helvetica Neue", "Noto Sans TC", Arial, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang TC", "Helvetica Neue", "Noto Sans TC", Arial, sans-serif;
+  --text-xs: 12px; --text-sm: 14px; --text-md: 17px; --text-lg: 21px; --text-xl: 28px; --text-2xl: 40px; --text-display: clamp(44px, 7vw, 72px);
+  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 20px; --space-xl: 28px; --space-2xl: 52px; --space-3xl: 90px;
+  --radius-xl: 28px; --radius-lg: 20px; --radius-md: 14px; --radius-pill: 9999px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1); --dur: 240ms; --dur-long: 480ms;
+  --container: 1200px; --gutter: 40px; --bar-h: 52px;
+}
+@media (max-width: 60rem) { :root { --gutter: 22px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --bar-h: 48px; } }
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 72px; }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink-2); font-family: var(--font); font-size: var(--text-md); line-height: 1.6; letter-spacing: -0.016em; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); color: var(--color-ink); font-weight: 600; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+p { margin: 0; text-wrap: pretty; }
+a { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-hairline); text-underline-offset: 0.25em; transition: text-decoration-color var(--dur) var(--ease); }
+a:hover { text-decoration-color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; transition: none; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+
+.bar { position: sticky; top: 0; z-index: 30; background: var(--nav-glass); -webkit-backdrop-filter: saturate(160%) blur(20px); backdrop-filter: saturate(160%) blur(20px); box-shadow: 0 1px 0 var(--color-hairline); }
+.bar-in { display: flex; align-items: center; gap: var(--space-lg); min-height: var(--bar-h); }
+.brand { display: flex; align-items: baseline; gap: var(--space-sm); text-decoration: none; color: var(--color-ink); font-family: var(--font-display); font-size: 19px; font-weight: 600; letter-spacing: 0.012em; white-space: nowrap; }
+.brand small { font-size: var(--text-xs); font-weight: 400; letter-spacing: 0; color: var(--color-muted); }
+.bar-in > .lang { margin-left: auto; }
+
+.doc { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3xl); max-width: 46rem; padding-block: var(--space-3xl) var(--space-2xl); }
+@media (max-width: 40rem) { .doc { padding-top: var(--space-2xl); } }
+.doc-head h1 { font-size: var(--text-2xl); line-height: 1.1; letter-spacing: -0.022em; }
+@media (max-width: 40rem) { .doc-head h1 { font-size: var(--text-xl); } }
+.app-head { display: flex; align-items: center; gap: var(--space-lg); }
+.app-head img { width: 88px; height: 88px; flex: none; border-radius: 20px; box-shadow: var(--ring); }
+@media (max-width: 40rem) { .app-head { gap: var(--space-md); } .app-head img { width: 72px; height: 72px; border-radius: 16px; } }
+.lede { margin-top: var(--space-2xs); font-size: var(--text-lg); line-height: 1.35; color: var(--color-ink-2); }
+@media (max-width: 40rem) { .lede { font-size: var(--text-md); } }
+.card > p { margin-top: var(--space-sm); }
+.updated { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); }
+.basis { margin-top: var(--space-lg); font-size: var(--text-sm); color: var(--color-ink-2); }
+.toc { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-xl); margin-top: var(--space-xl); font-size: var(--text-sm); }
+.card { background: var(--color-band); border-radius: var(--radius-xl); padding: var(--space-xl); }
+@media (max-width: 40rem) { .card { border-radius: var(--radius-lg); padding: var(--space-lg); } }
+.card h2 { font-size: var(--text-lg); }
+.card dl { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-sm); margin: var(--space-lg) 0 0; }
+.card dl > div { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: var(--space-md); font-size: var(--text-sm); }
+@media (max-width: 40rem) { .card dl > div { grid-template-columns: minmax(0, 1fr); gap: 0; } }
+.card dt { color: var(--color-muted); }
+.card dd { margin: 0; color: var(--color-ink); overflow-wrap: anywhere; }
+.sec > h2 { font-size: var(--text-xl); letter-spacing: -0.02em; padding-bottom: var(--space-md); border-bottom: 1px solid var(--color-hairline); }
+.items { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); margin-top: var(--space-xl); }
+.item h3 { font-size: var(--text-md); }
+.item p { margin-top: var(--space-2xs); }
+.contact p { margin-top: var(--space-xs); }
+
+.foot { background: var(--color-band); border-top: 1px solid var(--color-hairline); }
+.foot .container { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-xs) var(--space-xl); padding-block: var(--space-lg) var(--space-xl); font-size: var(--text-xs); color: var(--color-muted); }
+.foot a { color: var(--color-ink-2); text-decoration: none; }
+.foot a:hover { color: var(--color-ink); text-decoration: underline; }
+@media (prefers-reduced-motion: reduce) { a { transition: none; } }
+/* ok-i18n:start */
+/* ok-i18n：語言選單與各語言字體。顏色、圓角、陰影全部走頁面自己的 token。 */
+:root {
+  --font-lang-tc: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", sans-serif;
+  --font-lang-sc: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", sans-serif;
+  --font-lang-ja: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  --font-lang-ko: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --font-lang-hi: -apple-system, BlinkMacSystemFont, "Kohinoor Devanagari", "Noto Sans Devanagari", sans-serif;
+}
+:root:lang(zh-Hans) { --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", "Noto Sans SC", "Microsoft YaHei", sans-serif; --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Helvetica Neue", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+:root:lang(ja) { --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; }
+:root:lang(ko) { --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; }
+:root:lang(hi) { --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Kohinoor Devanagari", "Noto Sans Devanagari", "Nirmala UI", sans-serif; --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Kohinoor Devanagari", "Noto Sans Devanagari", "Nirmala UI", sans-serif; }
+:root:lang(hi) body, :root:lang(ko) body, :root:lang(ja) body { letter-spacing: 0; }
+:root:lang(en), :root:lang(es), :root:lang(pt), :root:lang(ms), :root:lang(hi) { word-break: normal; overflow-wrap: break-word; }
+
+.lang { position: relative; flex: none; }
+.lang-btn { display: inline-flex; align-items: center; gap: var(--space-xs, 8px); height: 32px; padding: 0 var(--space-sm, 12px) 0 var(--space-xs, 8px); font: inherit; font-size: var(--text-xs, 12px); color: var(--color-ink-2); background: transparent; border: 1px solid var(--color-hairline); border-radius: var(--radius-pill, 9999px); cursor: pointer; white-space: nowrap; transition: color var(--dur, 240ms) var(--ease), border-color var(--dur, 240ms) var(--ease), background-color var(--dur, 240ms) var(--ease); }
+.lang-btn svg { width: 14px; height: 14px; flex: none; }
+.lang-btn:hover, .lang-btn[aria-expanded="true"] { color: var(--color-ink); border-color: var(--color-ink); }
+.lang-btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; transition: none; }
+.lang-btn:active { background: var(--color-band); }
+.lang-menu { position: absolute; right: 0; top: calc(100% + 8px); z-index: 30; min-width: 176px; max-height: min(70dvh, 420px); overflow-y: auto; margin: 0; padding: var(--space-xs, 8px); list-style: none; background: var(--color-card); border-radius: var(--radius-md, 14px); box-shadow: var(--shadow-lift); }
+.lang-menu[hidden] { display: none; }
+.lang-menu button { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: var(--space-md, 16px); padding: var(--space-xs, 8px) var(--space-sm, 12px); font: inherit; font-size: var(--text-sm, 14px); line-height: 1.35; letter-spacing: 0; color: var(--color-ink); background: transparent; border: 0; border-radius: 9px; cursor: pointer; text-align: left; }
+.lang-menu button[lang="zh-Hant"] { font-family: var(--font-lang-tc); }
+.lang-menu button[lang="zh-Hans"] { font-family: var(--font-lang-sc); }
+.lang-menu button[lang="ja"] { font-family: var(--font-lang-ja); }
+.lang-menu button[lang="ko"] { font-family: var(--font-lang-ko); }
+.lang-menu button[lang="hi"] { font-family: var(--font-lang-hi); }
+.lang-menu button:hover { background: var(--color-band); }
+.lang-menu button:focus-visible { outline: 2px solid var(--color-focus); outline-offset: -2px; }
+.lang-menu button[aria-checked="true"]::after { content: ""; width: 9px; height: 5px; transform-origin: center; border-left: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(-45deg); }
+@media (prefers-reduced-motion: reduce) { .lang-btn { transition: none; } }
+/* ok-i18n:end */
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="container bar-in">
+    <a class="brand" href="/ok-caption/"><span data-i="app">字卡都ok</span></a>
+    <div class="lang" id="lang">
+  <button type="button" class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu" aria-label="Language"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="8" cy="8" r="6.3"/><path d="M1.7 8h12.6M8 1.7c1.8 1.7 2.7 3.8 2.7 6.3S9.8 12.6 8 14.3M8 1.7C6.2 3.4 5.3 5.5 5.3 8s.9 4.6 2.7 6.3"/></svg><span id="langCur">繁中</span></button>
+  <ul class="lang-menu" id="langMenu" role="menu" aria-label="Language" hidden></ul>
+</div>
+  </div>
+</header>
+
+<main class="container doc">
+  <div class="doc-head">
+    <div class="app-head">
+      <img src="icon-180.png" width="180" height="180" alt="">
+      <div>
+        <h1 data-i="app">字卡都ok</h1>
+        <p class="lede" data-i="sub">支援與隱私權政策</p>
+      </div>
+    </div>
+    <nav class="toc" aria-label="本頁內容" data-ia="aria-label:toc"><a href="#contact" data-i="contact_h">聯絡我們</a><a href="#how" data-i="how_h">使用說明</a><a href="#privacy" data-i="priv_h">隱私權政策</a></nav>
+  </div>
+
+  <section class="card" id="contact" aria-labelledby="contact-t">
+    <h2 id="contact-t" data-i="contact_h">聯絡我們</h2>
+    <p data-i="contact">使用上有問題、想要的功能，或任何隱私權相關的問題，都可以寫信給我們。</p>
+    <dl>
+      <div><dt data-i="mail_k">電子郵件</dt><dd><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#109;&#111;&#107;&#97;&#104;&#104;&#104;&#104;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#105;&#109;&#111;&#107;&#97;&#104;&#104;&#104;&#104;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a></dd></div>
+      <div><dt data-i="dev_k">開發者</dt><dd data-i="dev_v">破渡攝影工作室</dd></div>
+    </dl>
+  </section>
+
+  <section class="sec" id="how" aria-labelledby="how-t">
+    <h2 id="how-t" data-i="how_h">使用說明</h2>
+    <div class="items">
+      <div class="item">
+        <h3 data-i="h1_h">怎麼把字卡貼到限時動態</h3>
+        <p data-i="h1_p">打字、挑好樣式後，按右上角的「複製」，再到限時動態的編輯畫面貼上。</p>
+      </div>
+      <div class="item">
+        <h3 data-i="h2_h">怎麼加入自己的字體</h3>
+        <p data-i="h2_p">先把字體檔存到手機的「檔案」，再到「字體」分頁按「匯入」。請確認你有使用那款字體的授權。</p>
+      </div>
+      <div class="item">
+        <h3 data-i="h3_h">畫面上出現「缺」是什麼意思</h3>
+        <p data-i="h3_p">代表你選的字體沒有這幾個字，手機會改用別的字體補上，看起來會不太一樣。換一款字體就可以。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="privacy" aria-labelledby="privacy-t">
+    <h2 id="privacy-t" data-i="priv_h">隱私權政策</h2>
+    <p class="updated" data-i="updated">最後更新：2026 年 12 月 22 日</p>
+    <div class="items">
+      <div class="item">
+        <h3 data-i="p1_h">我們不收集你的資料</h3>
+        <p data-i="p1_p">字卡都ok 不需要註冊帳號，沒有廣告，沒有追蹤，App 裡也沒有放統計程式。你打的字、做的字卡和匯入的字體，都不會傳給我們或其他人。</p>
+      </div>
+      <div class="item">
+        <h3 data-i="p2_h">存在你手機裡的東西</h3>
+        <p data-i="p2_p">上次做到一半的字卡、你的字體順序和底框設定，以及你匯入的字體檔，只存在這台手機的 App 裡。刪除 App，這些資料會一起刪除。如果你有開 iCloud 備份，它們會跟著你的手機一起備份到你自己的 iCloud。</p>
+      </div>
+      <div class="item">
+        <h3 data-i="p3_h">照片</h3>
+        <p data-i="p3_p">你可以選一張照片當預覽的底。App 只讀取你選的那一張，用來在畫面上預覽，不會儲存，也不會上傳。存到相簿時，第一次會先徵求你的同意。</p>
+      </div>
+      <div class="item">
+        <h3 data-i="p4_h">剪貼簿</h3>
+        <p data-i="p4_p">按「複製」時，App 會把字卡圖片放進剪貼簿，讓你貼到其他 App。除非你自己按貼上，App 不會讀取剪貼簿裡的內容。</p>
+      </div>
+      <div class="item">
+        <h3 data-i="p5_h">政策更新</h3>
+        <p data-i="p5_p">如果內容有更動，會更新這一頁和上面的日期。中文版與其他語言版本不一致時，以繁體中文版為準。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="container">
+    <span data-i="dev_v">破渡攝影工作室</span><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#109;&#111;&#107;&#97;&#104;&#104;&#104;&#104;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#105;&#109;&#111;&#107;&#97;&#104;&#104;&#104;&#104;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a>
+  </div>
+</footer>
+
+<script>window.OK_I18N = {"app":["字卡都ok","字卡都ok","OK Caption","OK Caption","OK Caption","OK Caption","OK Caption","OK Caption","OK Caption"],"_title":["字卡都ok 支援與隱私權政策","字卡都ok 支持与隐私政策","OK Caption: support and privacy policy","OK Caption サポートとプライバシーポリシー","OK Caption 지원 및 개인정보 처리방침","OK Caption: ayuda y política de privacidad","OK Caption: suporte e política de privacidade","OK Caption: सहायता और गोपनीयता नीति","OK Caption: sokongan dan dasar privasi"],"_desc":["字卡都ok 的使用說明、聯絡方式與隱私權政策。","字卡都ok 的使用说明、联系方式与隐私政策。","How to use OK Caption, how to reach us, and our privacy policy.","OK Caption の使い方、お問い合わせ先、プライバシーポリシーのご案内です。","OK Caption 사용 방법, 문의처, 개인정보 처리방침 안내입니다.","Cómo usar OK Caption, cómo contactarnos y nuestra política de privacidad.","Como usar o OK Caption, como falar conosco e nossa política de privacidade.","OK Caption का उपयोग, हमसे संपर्क और हमारी गोपनीयता नीति।","Cara menggunakan OK Caption, cara menghubungi kami dan dasar privasi kami."],"sub":["支援與隱私權政策","支持与隐私政策","Support and privacy policy","サポートとプライバシーポリシー","지원 및 개인정보 처리방침","Ayuda y política de privacidad","Suporte e política de privacidade","सहायता और गोपनीयता नीति","Sokongan dan dasar privasi"],"updated":["最後更新：2026 年 12 月 22 日","最后更新：2026 年 12 月 22 日","Last updated: December 22, 2026","最終更新日：2026年12月22日","최종 업데이트: 2026년 12월 22일","Última actualización: 22 de diciembre de 2026","Última atualização: 22 de dezembro de 2026","अंतिम अपडेट: 22 दिसंबर 2026","Kemas kini terakhir: 22 Disember 2026"],"toc":["本頁內容","本页内容","On this page","このページの内容","이 페이지의 내용","En esta página","Nesta página","इस पेज पर","Di halaman ini"],"contact_h":["聯絡我們","联系我们","Contact us","お問い合わせ","문의하기","Contacto","Fale conosco","हमसे संपर्क करें","Hubungi kami"],"contact":["使用上有問題、想要的功能，或任何隱私權相關的問題，都可以寫信給我們。","使用上有问题、想要的功能，或任何隐私相关的问题，都可以写信给我们。","Email us about any problem, a feature you would like, or any question about privacy.","使い方で困ったこと、ほしい機能、プライバシーに関するご質問は、メールでお気軽にどうぞ。","사용 중 문제, 원하는 기능, 개인정보 관련 질문은 이메일로 보내 주세요.","Escríbenos si tienes algún problema, quieres proponer una función o tienes dudas sobre privacidad.","Escreva para nós sobre qualquer problema, uma função que você gostaria de ter ou dúvidas de privacidade.","किसी समस्या, मनचाहे फ़ीचर या गोपनीयता से जुड़े सवाल के लिए हमें ईमेल करें।","E-mel kami tentang sebarang masalah, ciri yang anda mahukan atau soalan berkaitan privasi."],"dev_k":["開發者","开发者","Developer","開発元","개발자","Desarrollador","Desenvolvedor","डेवलपर","Pembangun"],"dev_v":["破渡攝影工作室","破渡摄影工作室","Podu Photography Studio","Podu Photography Studio","Podu Photography Studio","Podu Photography Studio","Podu Photography Studio","Podu Photography Studio","Podu Photography Studio"],"mail_k":["電子郵件","电子邮件","Email","メール","이메일","Correo electrónico","E-mail","ईमेल","E-mel"],"how_h":["使用說明","使用说明","How to use it","使い方","사용 방법","Cómo se usa","Como usar","उपयोग कैसे करें","Cara menggunakannya"],"h1_h":["怎麼把字卡貼到限時動態","怎么把字卡贴到快拍","Adding a text card to your story","文字カードをストーリーズに貼るには","스토리에 텍스트 카드를 붙이는 방법","Poner una tarjeta de texto en tu historia","Colocar um cartão de texto no seu story","स्टोरी में टेक्स्ट कार्ड कैसे लगाएँ","Meletakkan kad teks pada story anda"],"h1_p":["打字、挑好樣式後，按右上角的「複製」，再到限時動態的編輯畫面貼上。","打字、挑好样式后，按右上角的“複製”，再到快拍的编辑画面粘贴。","Type your text, pick a style, tap Copy at the top right, then paste it while editing your story.","文字を入力してスタイルを選び、右上の「Copy」を押してから、ストーリーズの編集画面でペーストします。","글을 입력하고 스타일을 고른 뒤 오른쪽 위의 Copy를 누르고, 스토리 편집 화면에서 붙여 넣으세요.","Escribe el texto, elige un estilo, toca Copy arriba a la derecha y pégalo al editar tu historia.","Digite o texto, escolha um estilo, toque em Copy no canto superior direito e cole ao editar seu story.","टेक्स्ट लिखें, स्टाइल चुनें, ऊपर दाईं ओर Copy दबाएँ, फिर स्टोरी एडिट करते समय पेस्ट करें।","Taip teks, pilih gaya, ketik Copy di bahagian atas kanan, kemudian tampal semasa menyunting story anda."],"h2_h":["怎麼加入自己的字體","怎么加入自己的字体","Adding your own fonts","自分のフォントを追加するには","내 글꼴을 추가하는 방법","Añadir tus propias fuentes","Adicionar suas próprias fontes","अपने फ़ॉन्ट कैसे जोड़ें","Menambah fon anda sendiri"],"h2_p":["先把字體檔存到手機的「檔案」，再到「字體」分頁按「匯入」。請確認你有使用那款字體的授權。","先把字体文件存到手机的“文件”，再到“字體”分页按“匯入”。请确认你有使用那款字体的授权。","Save the font file to the Files app, then tap Import in the Font tab. Please make sure you have a licence to use that font.","フォントファイルを「ファイル」アプリに保存し、「Font」タブの「Import」を押します。そのフォントの使用許諾があることをご確認ください。","글꼴 파일을 '파일' 앱에 저장한 뒤 Font 탭에서 Import를 누르세요. 해당 글꼴의 사용 권한이 있는지 확인해 주세요.","Guarda el archivo de la fuente en la app Archivos y toca Import en la pestaña Font. Comprueba que tienes licencia para usarla.","Salve o arquivo da fonte no app Arquivos e toque em Import na aba Font. Confirme que você tem licença para usá-la.","फ़ॉन्ट फ़ाइल को Files ऐप में सेव करें, फिर Font टैब में Import दबाएँ। पक्का करें कि आपके पास उस फ़ॉन्ट का लाइसेंस है।","Simpan fail fon dalam aplikasi Files, kemudian ketik Import dalam tab Font. Pastikan anda mempunyai lesen untuk menggunakan fon itu."],"h3_h":["畫面上出現「缺」是什麼意思","画面上出现“缺”是什么意思","What \"Not in this font\" means","「Not in this font」という表示の意味","'Not in this font' 표시의 의미","Qué significa \"Not in this font\"","O que significa \"Not in this font\"","\"Not in this font\" का मतलब","Maksud \"Not in this font\""],"h3_p":["代表你選的字體沒有這幾個字，手機會改用別的字體補上，看起來會不太一樣。換一款字體就可以。","代表你选的字体没有这几个字，手机会改用别的字体补上，看起来会不太一样。换一款字体就可以。","The font you picked does not include those characters, so your phone fills them in with another font and they look different. Try another font.","選んだフォントにその文字が入っていないため、別のフォントで表示され、見た目が少し変わります。別のフォントをお試しください。","선택한 글꼴에 그 글자가 없어서 다른 글꼴로 표시되며 모양이 조금 달라 보입니다. 다른 글꼴로 바꿔 보세요.","La fuente elegida no incluye esos caracteres, así que el teléfono usa otra fuente y se ven distintos. Prueba con otra fuente.","A fonte escolhida não tem esses caracteres, então o telefone usa outra fonte e eles ficam diferentes. Experimente outra fonte.","चुने गए फ़ॉन्ट में वे अक्षर नहीं हैं, इसलिए फ़ोन दूसरे फ़ॉन्ट से दिखाता है और वे अलग दिखते हैं। कोई दूसरा फ़ॉन्ट आज़माएँ।","Fon yang dipilih tidak mempunyai aksara itu, jadi telefon menggunakan fon lain dan rupanya berbeza. Cuba fon lain."],"priv_h":["隱私權政策","隐私政策","Privacy policy","プライバシーポリシー","개인정보 처리방침","Política de privacidad","Política de privacidade","गोपनीयता नीति","Dasar privasi"],"p1_h":["我們不收集你的資料","我们不收集你的数据","We do not collect your data","データは収集しません","데이터를 수집하지 않습니다","No recogemos tus datos","Não coletamos seus dados","हम आपका डेटा इकट्ठा नहीं करते","Kami tidak mengumpul data anda"],"p1_p":["字卡都ok 不需要註冊帳號，沒有廣告，沒有追蹤，App 裡也沒有放統計程式。你打的字、做的字卡和匯入的字體，都不會傳給我們或其他人。","字卡都ok 不需要注册账号，没有广告，没有追踪，App 里也没有放统计程序。你打的字、做的字卡和导入的字体，都不会传给我们或其他人。","OK Caption needs no account, shows no ads, does no tracking and contains no analytics code. The text you type, the cards you make and the fonts you import are never sent to us or anyone else.","OK Caption はアカウント登録が不要で、広告も追跡も、解析用のプログラムもありません。入力した文字、作ったカード、読み込んだフォントが、私たちやほかの人に送られることはありません。","OK Caption은 계정이 필요 없고 광고와 추적이 없으며 통계 프로그램도 들어 있지 않습니다. 입력한 글, 만든 카드, 가져온 글꼴은 저희나 다른 누구에게도 전송되지 않습니다.","OK Caption no necesita cuenta, no muestra anuncios, no hace seguimiento y no incluye código de análisis. El texto que escribes, las tarjetas que haces y las fuentes que importas nunca se envían a nosotros ni a nadie más.","O OK Caption não exige conta, não mostra anúncios, não rastreia e não contém código de análise. O texto que você digita, os cartões que cria e as fontes que importa nunca são enviados a nós nem a ninguém.","OK Caption में खाता नहीं चाहिए, विज्ञापन नहीं हैं, ट्रैकिंग नहीं है और कोई एनालिटिक्स कोड नहीं है। आपका टेक्स्ट, आपके कार्ड और इम्पोर्ट किए गए फ़ॉन्ट हमें या किसी और को कभी नहीं भेजे जाते।","OK Caption tidak memerlukan akaun, tiada iklan, tiada penjejakan dan tiada kod analitik. Teks yang anda taip, kad yang anda buat dan fon yang anda import tidak pernah dihantar kepada kami atau sesiapa."],"p2_h":["存在你手機裡的東西","存在你手机里的东西","What stays on your phone","スマートフォンに保存されるもの","휴대전화에 저장되는 것","Lo que se guarda en tu teléfono","O que fica no seu telefone","आपके फ़ोन में क्या रहता है","Apa yang disimpan dalam telefon anda"],"p2_p":["上次做到一半的字卡、你的字體順序和底框設定，以及你匯入的字體檔，只存在這台手機的 App 裡。刪除 App，這些資料會一起刪除。如果你有開 iCloud 備份，它們會跟著你的手機一起備份到你自己的 iCloud。","上次做到一半的字卡、你的字体顺序和底框设定，以及你导入的字体文件，只存在这台手机的 App 里。删除 App，这些数据会一起删除。如果你开启了 iCloud 备份，它们会跟着你的手机一起备份到你自己的 iCloud。","Your unfinished card, your font order and box settings, and the font files you import are kept only in the app on this phone. Deleting the app deletes them. If you use iCloud Backup, they are backed up with your phone to your own iCloud.","作りかけのカード、フォントの並び順や枠の設定、読み込んだフォントファイルは、このスマートフォンのアプリ内にだけ保存されます。アプリを削除すると一緒に削除されます。iCloud バックアップを使っている場合は、ご自身の iCloud に一緒にバックアップされます。","작업 중이던 카드, 글꼴 순서와 상자 설정, 가져온 글꼴 파일은 이 휴대전화의 앱 안에만 저장됩니다. 앱을 삭제하면 함께 삭제됩니다. iCloud 백업을 사용하면 휴대전화와 함께 본인의 iCloud에 백업됩니다.","La tarjeta sin terminar, el orden de las fuentes, los ajustes de recuadro y las fuentes que importas se guardan solo en la app de este teléfono. Al borrar la app se borran. Si usas la copia en iCloud, se guardan con tu teléfono en tu propio iCloud.","O cartão inacabado, a ordem das fontes, os ajustes de caixa e as fontes importadas ficam só no app deste telefone. Ao apagar o app, eles são apagados. Se você usa o Backup do iCloud, eles são copiados com o telefone para o seu próprio iCloud.","आपका अधूरा कार्ड, फ़ॉन्ट का क्रम, बॉक्स की सेटिंग और इम्पोर्ट की गई फ़ॉन्ट फ़ाइलें सिर्फ़ इस फ़ोन के ऐप में रहती हैं। ऐप हटाने पर ये भी हट जाती हैं। iCloud Backup चालू हो तो ये फ़ोन के साथ आपके अपने iCloud में बैकअप होती हैं।","Kad yang belum siap, susunan fon, tetapan kotak dan fail fon yang diimport disimpan hanya dalam aplikasi di telefon ini. Memadam aplikasi akan memadamnya. Jika anda menggunakan iCloud Backup, ia disandarkan bersama telefon ke iCloud anda sendiri."],"p3_h":["照片","照片","Photos","写真","사진","Fotos","Fotos","फ़ोटो","Foto"],"p3_p":["你可以選一張照片當預覽的底。App 只讀取你選的那一張，用來在畫面上預覽，不會儲存，也不會上傳。存到相簿時，第一次會先徵求你的同意。","你可以选一张照片当预览的底。App 只读取你选的那一张，用来在画面上预览，不会保存，也不会上传。存到相册时，第一次会先征求你的同意。","You can pick a photo as the preview background. The app reads only the photo you pick, shows it on screen, and does not store or upload it. The first time you save a card to your photo library, the app asks for your permission.","プレビューの背景に写真を1枚選べます。アプリが読み込むのは選んだ写真だけで、画面に表示するために使い、保存もアップロードもしません。カードを写真に保存するときは、初回に許可を確認します。","미리보기 배경으로 사진 한 장을 고를 수 있습니다. 앱은 고른 사진만 읽어 화면에 보여 주며 저장하거나 업로드하지 않습니다. 카드를 사진 앱에 처음 저장할 때 먼저 허락을 구합니다.","Puedes elegir una foto como fondo de la vista previa. La app lee solo esa foto, la muestra en pantalla y no la guarda ni la sube. La primera vez que guardes una tarjeta en Fotos, la app te pedirá permiso.","Você pode escolher uma foto como fundo da prévia. O app lê só essa foto, mostra na tela e não a guarda nem envia. Na primeira vez que salvar um cartão em Fotos, o app pede sua permissão.","आप प्रीव्यू के पीछे एक फ़ोटो चुन सकते हैं। ऐप सिर्फ़ वही फ़ोटो पढ़ता है, स्क्रीन पर दिखाता है और उसे न सेव करता है, न अपलोड। पहली बार कार्ड को Photos में सेव करते समय ऐप आपसे अनुमति माँगता है।","Anda boleh memilih satu foto sebagai latar pratonton. Aplikasi hanya membaca foto itu, memaparkannya pada skrin, dan tidak menyimpan atau memuat naiknya. Kali pertama anda menyimpan kad ke Photos, aplikasi akan meminta kebenaran."],"p4_h":["剪貼簿","剪贴板","Clipboard","クリップボード","클립보드","Portapapeles","Área de transferência","क्लिपबोर्ड","Papan klip"],"p4_p":["按「複製」時，App 會把字卡圖片放進剪貼簿，讓你貼到其他 App。除非你自己按貼上，App 不會讀取剪貼簿裡的內容。","按“複製”时，App 会把字卡图片放进剪贴板，让你粘贴到其他 App。除非你自己按粘贴，App 不会读取剪贴板里的内容。","When you copy a card, the app puts its image on the clipboard so you can paste it into other apps. The app does not read your clipboard unless you paste something yourself.","コピーすると、ほかのアプリに貼れるようにカードの画像をクリップボードに入れます。ご自身でペーストしない限り、クリップボードの内容を読み取ることはありません。","복사하면 다른 앱에 붙여 넣을 수 있도록 카드 이미지를 클립보드에 넣습니다. 직접 붙여 넣지 않는 한 클립보드 내용을 읽지 않습니다.","Al copiar una tarjeta, la app pone su imagen en el portapapeles para que la pegues en otras apps. No lee tu portapapeles a menos que tú pegues algo.","Ao copiar um cartão, o app coloca a imagem na área de transferência para você colar em outros apps. Ele não lê sua área de transferência, a menos que você cole algo.","कार्ड कॉपी करने पर ऐप उसकी इमेज क्लिपबोर्ड में रखता है ताकि आप दूसरे ऐप में पेस्ट कर सकें। जब तक आप खुद पेस्ट न करें, ऐप क्लिपबोर्ड नहीं पढ़ता।","Apabila anda menyalin kad, aplikasi meletakkan imejnya pada papan klip supaya anda boleh menampalnya dalam aplikasi lain. Aplikasi tidak membaca papan klip anda melainkan anda sendiri menampal sesuatu."],"p5_h":["政策更新","政策更新","Changes to this policy","ポリシーの変更","정책 변경","Cambios en esta política","Alterações nesta política","इस नीति में बदलाव","Perubahan pada dasar ini"],"p5_p":["如果內容有更動，會更新這一頁和上面的日期。中文版與其他語言版本不一致時，以繁體中文版為準。","如果内容有更动，会更新这一页和上面的日期。各语言版本不一致时，以繁体中文版为准。","If anything changes, we will update this page and the date above. If the language versions differ, the Traditional Chinese version applies.","内容に変更があれば、このページと上の日付を更新します。言語によって内容が異なる場合は、繁体字中国語版を優先します。","내용이 바뀌면 이 페이지와 위의 날짜를 업데이트합니다. 언어별 내용이 다르면 번체 중국어판이 우선합니다.","Si algo cambia, actualizaremos esta página y la fecha de arriba. Si las versiones difieren, prevalece la versión en chino tradicional.","Se algo mudar, atualizaremos esta página e a data acima. Se as versões divergirem, vale a versão em chinês tradicional.","कुछ बदलने पर हम यह पेज और ऊपर की तारीख अपडेट करेंगे। अलग-अलग भाषाओं में अंतर हो तो पारंपरिक चीनी संस्करण मान्य होगा।","Jika ada perubahan, kami akan mengemas kini halaman ini dan tarikh di atas. Jika versi bahasa berbeza, versi Cina Tradisional terpakai."]};</script>
+<script>// ok-i18n: imokahhhh.com 共用多國語言。順序 = 網址 ?lang= → 使用者上次選的（全站共用 ok-lang）→ 瀏覽器語言 → English
+// 用法：頁面先放一段 inline script 設定 window.OK_I18N = { key: [9 個語言] }（順序同 LANGS），再放這支程式。
+// 標記：data-i="key"（換 textContent；key 以 ! 結尾換 innerHTML）、data-ia="aria-label:key;title:key2"（換屬性）。
+// 特殊 key：_title（document.title）、_desc（meta description）。
+(function () {
+  if (window.top !== window.self) return;
+  var D = window.OK_I18N || {};
+  var LANGS = ['zh-Hant', 'zh-Hans', 'en', 'ja', 'ko', 'es', 'pt', 'hi', 'ms'];
+  var NAMES = { 'zh-Hant': '繁體中文', 'zh-Hans': '简体中文', en: 'English', ja: '日本語', ko: '한국어', es: 'Español', pt: 'Português', hi: 'हिन्दी', ms: 'Bahasa Melayu' };
+  var SHORT = { 'zh-Hant': '繁中', 'zh-Hans': '简中', en: 'EN', ja: '日本語', ko: '한국어', es: 'ES', pt: 'PT', hi: 'हिं', ms: 'MS' };
+  var cur = 'zh-Hant';
+  function norm(t) {
+    t = String(t || '').toLowerCase();
+    if (t.indexOf('zh') === 0) return /hant|-tw|-hk|-mo/.test(t) ? 'zh-Hant' : 'zh-Hans';
+    var b = t.split('-')[0];
+    if (b === 'id') return 'ms';
+    return LANGS.indexOf(b) >= 0 ? b : null;
+  }
+  function detect() {
+    var q = /[?&]lang=([\w-]+)/.exec(location.search);
+    if (q) { var n = LANGS.indexOf(q[1]) >= 0 ? q[1] : norm(q[1]); if (n) return n; }
+    try {
+      var saved = localStorage.getItem('ok-lang') || localStorage.getItem('bk-lang');
+      if (LANGS.indexOf(saved) >= 0) return saved;
+    } catch (e) {}
+    var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language];
+    for (var i = 0; i < list.length; i++) { var l = norm(list[i]); if (l) return l; }
+    return 'en';
+  }
+  function t(key, lang) {
+    var v = D[key]; if (!v) return '';
+    var s = v[LANGS.indexOf(lang || cur)];
+    return s == null || s === '' ? (v[2] || v[0]) : s;   // 缺翻譯時退回英文，再退回繁中
+  }
+  function fmt(s, vars) { return String(s).replace(/\{(\w+)\}/g, function (m, k) { return vars && k in vars ? vars[k] : m; }); }
+  function apply(lang) {
+    cur = lang;
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-i]').forEach(function (el) {
+      var k = el.getAttribute('data-i'), v = t(k);
+      if (!v) return;
+      if (k.slice(-1) === '!') el.innerHTML = v; else el.textContent = v;
+    });
+    document.querySelectorAll('[data-ia]').forEach(function (el) {
+      el.getAttribute('data-ia').split(';').forEach(function (pair) {
+        var p = pair.split(':'); if (p.length === 2 && D[p[1]]) el.setAttribute(p[0].trim(), t(p[1].trim()));
+      });
+    });
+    if (D._title) document.title = t('_title');
+    var md = document.querySelector('meta[name="description"]'); if (md && D._desc) md.setAttribute('content', t('_desc'));
+    var c = document.getElementById('langCur'); if (c) { c.textContent = SHORT[lang]; }
+    var b = document.getElementById('langBtn'); if (b) b.setAttribute('aria-label', 'Language: ' + NAMES[lang]);
+    document.querySelectorAll('#langMenu [role="menuitemradio"]').forEach(function (x) { x.setAttribute('aria-checked', String(x.getAttribute('lang') === lang)); });
+    document.dispatchEvent(new CustomEvent('ok:lang', { detail: lang }));
+  }
+  window.OK = { t: t, fmt: fmt, lang: function () { return cur; }, apply: apply, LANGS: LANGS };
+
+  // 語言選單：地球圖示 + 簡稱，點開是各語言的原文名稱
+  var btn = document.getElementById('langBtn'), menu = document.getElementById('langMenu'), wrap = document.getElementById('lang');
+  if (btn && menu && wrap) {
+    LANGS.forEach(function (l) {
+      var li = document.createElement('li'); li.setAttribute('role', 'none');
+      var x = document.createElement('button');
+      x.type = 'button'; x.setAttribute('role', 'menuitemradio'); x.setAttribute('lang', l); x.textContent = NAMES[l];
+      x.addEventListener('click', function () {
+        try { localStorage.setItem('ok-lang', l); } catch (e) {}
+        close(); apply(l); btn.focus();
+      });
+      li.appendChild(x); menu.appendChild(li);
+    });
+    var open = function () { menu.hidden = false; btn.setAttribute('aria-expanded', 'true'); var c = menu.querySelector('[aria-checked="true"]') || menu.querySelector('button'); c.focus(); };
+    var close = function () { menu.hidden = true; btn.setAttribute('aria-expanded', 'false'); };
+    btn.addEventListener('click', function () { if (menu.hidden) open(); else close(); });
+    document.addEventListener('click', function (e) { if (!menu.hidden && !wrap.contains(e.target)) close(); });
+    menu.addEventListener('keydown', function (e) {
+      var items = Array.prototype.slice.call(menu.querySelectorAll('button')), i = items.indexOf(document.activeElement);
+      if (e.key === 'Escape') { close(); btn.focus(); }
+      else if (e.key === 'ArrowDown') { e.preventDefault(); items[(i + 1) % items.length].focus(); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); items[(i - 1 + items.length) % items.length].focus(); }
+    });
+  }
+  apply(detect());
+})();
+</script>
+</body>
+</html>
