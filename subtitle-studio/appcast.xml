@@ -3,6 +3,27 @@
     <channel>
         <title>SubtitleStudio</title>
         <item>
+            <title>1.0.1</title>
+            <pubDate>Wed, 23 Dec 2026 11:52:46 +0800</pubDate>
+            <link>https://imokahhhh.com/subtitle-studio</link>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>字幕工作室 1.0.1</h2>
+<ul>
+  <li>換句長、換空隙門檻幾乎不用等：兩小時的影片從將近 1 秒變成千分之幾秒，畫面不會再卡住。</li>
+  <li>修正中文和英文、數字之間沒有自動補空格（1.0 的錯誤）。</li>
+  <li>修正約數被連成數字：「兩三年」不會再變成 23 年，「四五十分鐘」不會變成 450 分鐘，「亂七八糟」也不會變成亂 78 糟。</li>
+  <li>「四千萬」寫成 4000 萬，不再是 40000000；「一段時間」「另一端」保留國字。</li>
+  <li>畫面比例寫成 3:2、16:9；型號 GFX100RF、X100VI、Z6III、A7R5 不再被拆開；認得 35-150mm、50-150mm、400-800mm。</li>
+  <li>用戶、擴展、打開、設備、點擊、局部照講的寫，不再換成別的詞。</li>
+  <li>標點拿掉後，前後的英文或數字會留空格，不會黏成一串。</li>
+  <li>修正取消排隊時會有兩支同時上傳、刪除專案後辨識還在背景繼續跑。</li>
+</ul>
+]]></description>
+            <enclosure url="https://imokahhhh.com/subtitle-studio/downloads/SubtitleStudio-1.0.1.dmg" length="2985838" type="application/octet-stream" sparkle:edSignature="DtLiOqHTsINp4Jf0ooPt++PvYlOlaWi3K6XyCWbC5obl3QcCiCYsMqba/BL/JtYAOWWcONO0ry6m4kRrHvz2CQ=="/>
+        </item>
+        <item>
             <title>1.0</title>
             <pubDate>Fri, 11 Dec 2026 22:30:21 +0800</pubDate>
             <link>https://imokahhhh.com/subtitle-studio</link>
