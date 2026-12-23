@@ -3,6 +3,21 @@
     <channel>
         <title>SubtitleStudio</title>
         <item>
+            <title>1.0.2</title>
+            <pubDate>Wed, 23 Dec 2026 13:27:29 +0800</pubDate>
+            <link>https://imokahhhh.com/subtitle-studio</link>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>字幕工作室 1.0.2</h2>
+<ul>
+  <li>變焦鏡頭寫法補完：辨識成「35、150」「24 70」的，會寫成 35-150mm、24-70mm；一整串定焦（24、28、35）不受影響。</li>
+  <li>「卡口」照講的寫，不再改成「接環」。</li>
+</ul>
+]]></description>
+            <enclosure url="https://imokahhhh.com/subtitle-studio/downloads/SubtitleStudio-1.0.2.dmg" length="2988157" type="application/octet-stream" sparkle:edSignature="l84tFBk1gdKstr3kvzO/MOapqmr853/1S8H2mGPECSuTuab/tNqvNOIDMrjNex03b2nAHIg4739grp2W2BGdAg=="/>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Wed, 23 Dec 2026 11:52:46 +0800</pubDate>
             <link>https://imokahhhh.com/subtitle-studio</link>
