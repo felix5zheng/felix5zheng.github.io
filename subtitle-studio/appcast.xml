@@ -3,6 +3,21 @@
     <channel>
         <title>SubtitleStudio</title>
         <item>
+            <title>1.0.4</title>
+            <pubDate>Thu, 24 Dec 2026 11:17:40 +0800</pubDate>
+            <link>https://imokahhhh.com/subtitle-studio</link>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>字幕工作室 1.0.4</h2>
+<ul>
+  <li>API Key 輸入錯誤時，畫面會直接顯示「API Key 無效」並讓你重新輸入，存好後自動接著辨識。</li>
+  <li>同時有好幾個專案因為 Key 無效而失敗時，換一次 Key 就會全部重新辨識。</li>
+</ul>
+]]></description>
+            <enclosure url="https://imokahhhh.com/subtitle-studio/downloads/SubtitleStudio-1.0.4.dmg" length="2997211" type="application/octet-stream" sparkle:edSignature="EsvcrZSKU/Le1UGAE0T34qnwMQLUnvuh48dEvm8RUIrbqlgrowsACk4YhbW+dfaKDt/di4soWH3ZW26FnEqJAw=="/>
+        </item>
+        <item>
             <title>1.0.3</title>
             <pubDate>Wed, 23 Dec 2026 14:24:23 +0800</pubDate>
             <link>https://imokahhhh.com/subtitle-studio</link>
@@ -30,27 +45,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://imokahhhh.com/subtitle-studio/downloads/SubtitleStudio-1.0.2.dmg" length="2988157" type="application/octet-stream" sparkle:edSignature="l84tFBk1gdKstr3kvzO/MOapqmr853/1S8H2mGPECSuTuab/tNqvNOIDMrjNex03b2nAHIg4739grp2W2BGdAg=="/>
-        </item>
-        <item>
-            <title>1.0.1</title>
-            <pubDate>Wed, 23 Dec 2026 11:52:46 +0800</pubDate>
-            <link>https://imokahhhh.com/subtitle-studio</link>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>字幕工作室 1.0.1</h2>
-<ul>
-  <li>換句長、換空隙門檻幾乎不用等：兩小時的影片從將近 1 秒變成千分之幾秒，畫面不會再卡住。</li>
-  <li>修正中文和英文、數字之間沒有自動補空格（1.0 的錯誤）。</li>
-  <li>修正約數被連成數字：「兩三年」不會再變成 23 年，「四五十分鐘」不會變成 450 分鐘，「亂七八糟」也不會變成亂 78 糟。</li>
-  <li>「四千萬」寫成 4000 萬，不再是 40000000；「一段時間」「另一端」保留國字。</li>
-  <li>畫面比例寫成 3:2、16:9；型號 GFX100RF、X100VI、Z6III、A7R5 不再被拆開；認得 35-150mm、50-150mm、400-800mm。</li>
-  <li>用戶、擴展、打開、設備、點擊、局部照講的寫，不再換成別的詞。</li>
-  <li>標點拿掉後，前後的英文或數字會留空格，不會黏成一串。</li>
-  <li>修正取消排隊時會有兩支同時上傳、刪除專案後辨識還在背景繼續跑。</li>
-</ul>
-]]></description>
-            <enclosure url="https://imokahhhh.com/subtitle-studio/downloads/SubtitleStudio-1.0.1.dmg" length="2985838" type="application/octet-stream" sparkle:edSignature="DtLiOqHTsINp4Jf0ooPt++PvYlOlaWi3K6XyCWbC5obl3QcCiCYsMqba/BL/JtYAOWWcONO0ry6m4kRrHvz2CQ=="/>
         </item>
     </channel>
 </rss>
