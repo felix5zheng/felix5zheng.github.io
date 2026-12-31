@@ -6,7 +6,7 @@
 <meta name="supported-color-schemes" content="light">
 <meta name="darkreader-lock">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-VeXR9Fpzj4P+OHBfPXXYp4xtP4Zm9Gf8vINJKcVKSz8='; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-4pT2MS55jtPsyyED8BkD2eDyqeYkXh2o2GzUbOVyKPY='; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>2027 ok 專屬會員桌布</title>
 <meta name="description" content="我都ok啊送給會員的手機桌布，附 iPhone Duo 橫幅版本。">
 <meta property="og:type" content="website">
@@ -126,13 +126,19 @@ button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:
 .end h2{--ih:max(100lvh,100vw/1.635);position:absolute;inset:calc(43% - var(--ih)*.034 - 1em) 0 auto;font-size:clamp(76px,15vw,220px);line-height:1;letter-spacing:0;white-space:nowrap}
 @media (max-width:40rem){.end h2{--ih:max(100lvh,100vw/.62)}}
 .mark{position:absolute;top:0}
-.sky{position:absolute;visibility:hidden;pointer-events:none}
-.fly{position:absolute;z-index:4;left:0;top:0;width:1px;height:1px;max-width:none;transform-origin:0 0;visibility:hidden;pointer-events:none;-webkit-user-drag:none}
-.fly-on .fly{visibility:visible;will-change:transform,clip-path,opacity}
+.sky{position:absolute;z-index:4;inset:0 0 auto;height:100vh;height:100lvh;overflow:clip;visibility:hidden;pointer-events:none}
+.cue,.half,.back{position:absolute;left:0;width:1px;height:1px;visibility:hidden}
+.cue{top:94vh;top:94svh}.half{top:55vh;top:55svh}.back{top:6px;bottom:0;height:auto}
+.fly{position:absolute;left:0;top:0;overflow:hidden;transform-origin:0 0}
+.fly img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:var(--at,50% 50%);-webkit-user-drag:none}
+.fly-on{z-index:1}.fly-on .sky{visibility:visible}.fly-on .fly,.fly-on .fly img{will-change:transform}
+.fly-hide h2,.fly-hide .seg,.fly-hide .dock,.fly-hide .lits{opacity:0}
 .fly-on .dev{transition:none}.fly-on .pair,.fly-on .seg,.fly-on .dock{pointer-events:none}
 @media (prefers-reduced-motion:no-preference) and (orientation:portrait),(prefers-reduced-motion:no-preference) and (min-height:30rem){
-.js .end{height:280vh}.js .end .hold{position:sticky;top:0}.js .end h2{will-change:transform}
-.js .duo{height:250vh;padding-block:0}.js .duo .hold{position:sticky;top:0;height:100svh}.js .mark{top:132vh}.js .sky{inset:0 0 auto;height:100vh;height:100lvh}
+.js .duo{padding-block:0;padding-bottom:calc(100lvh - 100svh)}.js .duo .hold{min-height:100vh;min-height:100svh}
+}
+@media (prefers-reduced-motion:no-preference) and (hover:none) and (orientation:portrait),(prefers-reduced-motion:no-preference) and (hover:none) and (min-height:30rem){
+html.js{scroll-snap-type:y mandatory}.js .stage,.js .duo,.js .end{scroll-snap-align:start}.js .duo{scroll-snap-stop:always}.js .how{scroll-snap-align:end}
 }
 @media (hover:hover){
 .bar a:hover{text-decoration:underline;text-underline-offset:5px}
@@ -144,7 +150,7 @@ button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:
 .duo .thumbs{grid-auto-columns:64px}.duo .thumbs a{height:46px}
 .save{--bw:116px;height:46px}
 .pair{position:relative;--dh:min(calc((100vw - var(--gutter)*2)/2.24),calc(100svh - 372px),560px);--ch:var(--dh);display:flex;justify-content:center;gap:calc(var(--dh)*.11);margin-block:var(--space-2xl)}
-.js .dev.off{opacity:1;scale:1;pointer-events:auto}
+.js .dev.off{opacity:1;scale:1;pointer-events:auto}.js .fly-hide .dev.off{opacity:0}
 .seg{display:none}
 .deck{--h:clamp(320px,calc(100svh - 288px),780px)}
 :root{--sp:128px}
@@ -188,11 +194,11 @@ button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:
 </div>
 <div class="seg" role="group" aria-label="機身狀態"><button type="button" aria-pressed="true">展開</button><button type="button" aria-pressed="false">合上</button></div>
 <div class="dock"><p class="title" aria-live="polite">神社石階</p><nav class="thumbs" aria-label="選一張 iPhone Duo 桌布"><a href="duo/1.jpg" data-file="imokahhhh-duo-1.jpg" data-name="神社石階" data-ink="0" data-lum="0.17"><img src="v/e1.webp" width="198" height="132" alt="神社石階" loading="lazy" decoding="async"></a><a href="duo/2.jpg" data-file="imokahhhh-duo-2.jpg" data-name="橘紅山頭" data-ink="0" data-lum="0.28"><img src="v/e2.webp" width="198" height="132" alt="橘紅山頭" loading="lazy" decoding="async"></a><a href="duo/3.jpg" data-file="imokahhhh-duo-3.jpg" data-name="長橋日出" data-ink="1" data-lum="0.13"><img src="v/e3.webp" width="198" height="132" alt="長橋日出" loading="lazy" decoding="async"></a><a href="duo/4.jpg" data-file="imokahhhh-duo-4.jpg" data-name="山的倒影" data-ink="1" data-lum="0.16"><img src="v/e4.webp" width="198" height="132" alt="山的倒影" loading="lazy" decoding="async"></a><a href="duo/5.jpg" data-file="imokahhhh-duo-5.jpg" data-name="雪中列車" data-ink="0" data-lum="0.54"><img src="v/e5.webp" width="198" height="132" alt="雪中列車" loading="lazy" decoding="async"></a><a href="duo/6.jpg" data-file="imokahhhh-duo-6.jpg" data-name="雪山日出" data-ink="0" data-lum="0.08"><img src="v/e6.webp" width="198" height="132" alt="雪山日出" loading="lazy" decoding="async"></a><a href="duo/7.jpg" data-file="imokahhhh-duo-7.jpg" data-name="大雪樹林" data-ink="1" data-lum="0.89"><img src="v/e7.webp" width="198" height="132" alt="大雪樹林" loading="lazy" decoding="async"></a><a href="duo/8.jpg" data-file="imokahhhh-duo-8.jpg" data-name="山頭的太陽" data-ink="0" data-lum="0.08"><img src="v/e8.webp" width="198" height="132" alt="山頭的太陽" loading="lazy" decoding="async"></a></nav><a class="save" href="duo/1.jpg" download="imokahhhh-duo-1.jpg" aria-label="下載神社石階"><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path class="dl" d="M8 2v8M4.700 6.900 8 10.200l3.300-3.300M2.800 13.500h10.400"/><path class="ok" d="m3 8.500 3.500 3.500L13 4.800"/></svg><span class="txt">下載</span></a></div>
-<i class="sky"></i><img class="fly" src="v/w1s.webp" alt="" loading="lazy" decoding="async">
+<div class="sky"><div class="fly"><img src="v/w1s.webp" alt="" loading="lazy" decoding="async"></div></div><i class="cue"></i><i class="half"></i><i class="back"></i>
 </div>
 </section>
 <section class="how"><details><summary>怎麼設成桌布<svg viewBox="0 0 14 14" aria-hidden="true"><path class="v" d="M7 1.500v11"/><path d="M1.500 7h11"/></svg></summary><p>下載好之後，打開「設定」的「背景圖片」，加入新的背景圖片，再選「照片」裡剛存的那一張。</p></details></section>
-<section class="end"><div class="hold"><picture><source media="(max-width: 40rem)" srcset="v/end-s.webp"><img src="v/end.webp" width="2400" height="1468" alt="" loading="lazy" decoding="async"></picture><i class="night"></i><h2>新年快樂</h2><picture><source media="(max-width: 40rem)" srcset="v/end-s-front.webp"><img src="v/end-front.webp" width="2400" height="1468" alt="" loading="lazy" decoding="async"></picture></div></section>
+<section class="end"><div class="hold"><picture><source media="(max-width: 40rem)" srcset="v/end-s.webp"><img src="v/end.webp" width="2400" height="1468" alt="" loading="lazy" decoding="async"></picture><i class="night"></i><h2>新年快樂</h2><picture><source media="(max-width: 40rem)" srcset="v/end-s-front.webp"><img src="v/end-front.webp" width="2400" height="1468" alt="" loading="lazy" decoding="async"></picture></div><i class="cue"></i><i class="half"></i><i class="back"></i></section>
 </main>
 <script>(function () {
 if (window.top !== window.self) return;
@@ -211,9 +217,9 @@ function press(el, fn) {
 var wide2 = matchMedia('(min-width: 46rem)'), soonB = null;
 function mark(list, i) { list.forEach(function (e, k) { if (k === i) e.setAttribute('aria-current', 'true'); else e.removeAttribute('aria-current'); }); }
 function target(save, a, name) { save.href = a.href; save.setAttribute('download', a.dataset.file); save.setAttribute('aria-label', '下載' + name); reset(save); }
-var moved = 0, held = false; addEventListener('scroll', function () { moved = performance.now(); }, { passive: true });
+var moved = 0, held = false, busy = false; addEventListener('scroll', function () { moved = performance.now(); }, { passive: true });
 addEventListener('touchstart', function () { held = true; }, { passive: true }); ['touchend', 'touchcancel'].forEach(function (n) { addEventListener(n, function () { held = false; moved = performance.now(); }, { passive: true }); });
-function rest(fn) { if (!held && performance.now() - moved > 260) fn(); else setTimeout(function () { rest(fn); }, 90); }
+function rest(fn) { if (!held && !busy && performance.now() - moved > 260) fn(); else setTimeout(function () { rest(fn); }, 90); }
 var stage = $('.stage'), reel = $('.reel'), phones = $$('.phone'), th = $$('.stage .thumbs a'), sSave = $('.stage .save'), sTitle = $('.stage .title'), cur = -1, step = 1, tick = 0;
 function pick(i) {
   if (i === cur) return; cur = i;
@@ -330,53 +336,62 @@ $$('.save').forEach(function (a) {
   });
 });
 var moving = matchMedia('(prefers-reduced-motion: no-preference) and (orientation: portrait), (prefers-reduced-motion: no-preference) and (min-height: 30rem)');
-function track(el, fn) {
-  var on = false, id = 0; function run() { id = 0; fn(); } function ask1() { if (on && !id) id = requestAnimationFrame(run); }
-  new IntersectionObserver(function (es) { on = es[es.length - 1].isIntersecting; run(); }, { rootMargin: '10% 0px' }).observe(el);
-  addEventListener('scroll', ask1, { passive: true }); return ask1;
+function scene(sel, on, off) {
+  var q = $(sel), near = false;
+  new IntersectionObserver(function (es) { var e = es[es.length - 1]; if (e.isIntersecting || e.boundingClientRect.top < 0) on(); }).observe($('.cue', q));
+  new IntersectionObserver(function (es) { near = es[es.length - 1].isIntersecting; if (near) rest(function () { if (near) on(); }); }).observe($('.half', q));
+  new IntersectionObserver(function (es) { var e = es[es.length - 1]; if (!e.isIntersecting && e.boundingClientRect.top > 0) off(); }).observe($('.back', q));
 }
-var narrow = matchMedia('(max-width: 40rem)'), end = $('.end'), eh = $('.end .hold'), night = $('.night'), fest = $('.end h2'), drop1 = 0;
-function sunSize() { drop1 = fest.offsetHeight * 1.05 + Math.max(eh.offsetHeight, eh.clientWidth / (narrow.matches ? .62 : 1.635)) * .125; }
-function sun() {
-  if (!moving.matches) { night.style.opacity = ''; fest.style.transform = ''; return; }
-  var p = clamp(-end.getBoundingClientRect().top / (end.offsetHeight - eh.offsetHeight)), t = 1 - Math.pow(1 - clamp((p - .12) / .72), 2.6);
-  night.style.opacity = (.86 * (1 - p)).toFixed(3); fest.style.transform = 'translate3d(0,' + ((1 - t) * drop1).toFixed(2) + 'px,0)';
+var narrow = matchMedia('(max-width: 40rem)'), eh = $('.end .hold'), night = $('.night'), fest = $('.end h2'), low = false;
+function sunDown() {
+  if (!moving.matches || !root.animate) return; low = true; var drop = fest.offsetHeight * 1.05 + Math.max(eh.offsetHeight, eh.clientWidth / (narrow.matches ? .62 : 1.635)) * .125;
+  fest.style.transform = 'translate3d(0,' + drop.toFixed(1) + 'px,0)'; night.style.opacity = .86;
 }
-sunSize(); var sunAsk = track(end, sun);
-var dh = $('.duo .hold'), sky = $('.sky'), fly = $('.fly'), flying = false, quiet = false, flyI = -1, m1 = null, SHR = 1.09, FAD = .16;
+function sunUp() {
+  if (!low) return; low = false; var from = fest.style.transform; fest.style.transform = ''; night.style.opacity = '';
+  night.animate([{ opacity: .86 }, { opacity: 0 }], { duration: 2200, delay: 200, easing: 'cubic-bezier(.4,0,.4,1)', fill: 'backwards' });
+  fest.animate([{ transform: from }, { transform: 'translate3d(0,0,0)' }], { duration: 1900, delay: 350, easing: 'cubic-bezier(.25,.6,.2,1)', fill: 'backwards' });
+}
+var dh = $('.duo .hold'), sky = $('.sky'), fly = $('.fly'), st = 0, quiet = false, flyI = -1, runs = [], to1 = '', D0 = 200, D1 = 1150;
 var side = [$('.duo h2'), seg, $('.duo .dock')];
 function flySet(i) {
-  if (flyI === i) return; flyI = i; fly.src = src(i);
-  if (moving.matches) rest(function () { if (flyI !== i) return; var m = new Image(); m.src = 'v/f' + (i + 1) + '.webp'; (m.decode ? m.decode() : Promise.resolve()).then(function () { if (flyI !== i) return; m.className = 'fly'; m.alt = ''; m.style.cssText = fly.style.cssText; fly.replaceWith(m); fly = m; }, function () {}); });
+  if (flyI === i) return; flyI = i; fly.firstChild.src = src(i); fly.firstChild.loading = 'eager'; if (moving.matches) rest(function () { flyBig(i); });
+}
+function flyBig(i) {
+  if (flyI !== i) return; var m = new Image(); m.alt = ''; m.src = 'v/f' + (i + 1) + '.webp';
+  (m.decode ? m.decode() : Promise.resolve()).then(function put() { if (flyI !== i) return; if (st === 2) { setTimeout(put, 300); return; } var o = fly.firstChild; fly.appendChild(m); requestAnimationFrame(function () { requestAnimationFrame(function () { o.remove(); }); }); }, function () {});
 }
 function flyMeasure() {
-  var k = !wide2.matches && seg.classList.contains('r') ? 1 : 0, H = dh.getBoundingClientRect(), g = $('.glass', devs[k]).getBoundingClientRect(), pos = parseFloat(getComputedStyle(pics[k][dc]).objectPosition) / 100, A = 1.5;
-  var W = dh.clientWidth, V = Math.max(sky.offsetHeight, window.innerHeight), iw = Math.max(W, V * A), ih = iw / A, fw = Math.max(g.width, g.height * A), fh = fw / A, r = g.height * .053;
-  m1 = { W: W, V: V, w: iw, h: ih, x: (W - iw) / 2, y: (V - ih) / 2, s: fw / iw, fx: g.left - H.left + (g.width - fw) * pos, fy: g.top - H.top + (g.height - fh) / 2, l: g.left - H.left, t: g.top - H.top, r: g.right - H.left, b: g.bottom - H.top, c: k ? [0, r, r, 0] : [r, r, r, r] };
-  fly.style.width = iw + 'px'; fly.style.height = ih + 'px';
+  var k = !wide2.matches && seg.classList.contains('r') ? 1 : 0, g = $('.glass', devs[k]), H = dh.getBoundingClientRect(), r = g.getBoundingClientRect(), W = dh.clientWidth, V = sky.offsetHeight;
+  var z = Math.max(W / r.width, V / r.height) * 1.06, w = r.width * z, h = r.height * z;
+  fly.style.width = w + 'px'; fly.style.height = h + 'px'; fly.style.borderRadius = getComputedStyle(g).borderRadius; fly.style.setProperty('--at', getComputedStyle(pics[k][dc]).objectPosition);
+  fly.style.transform = 'translate3d(' + (W - w) / 2 + 'px,' + (V - h) / 2 + 'px,0) scale(1)'; to1 = 'translate3d(' + (r.left - H.left) + 'px,' + (r.top - H.top) + 'px,0) scale(' + 1 / z + ')';
   side.lit = $('.lits', devs[k]); side.dev = wide2.matches ? devs[1] : null;
 }
-function flyState(on) {
-  flying = on; if (on) quiet = true; duo.classList.toggle('fly-on', on);
-  if (on) { flyMeasure(); return; }
-  if (!moving.matches) fly.style.cssText = '';
-  side.concat([side.lit, side.dev]).forEach(function (e) { if (e) e.style.opacity = ''; });
-  rest(function () { if (flying) return; quiet = false; wakeB(8); wakeD(8); });
+function arm() { if (st || !moving.matches || !root.animate) return; st = 1; quiet = true; flyMeasure(); duo.classList.add('fly-on', 'fly-hide'); }
+function land() {
+  if (!st) return; st = 0; busy = false; runs.forEach(function (a) { a.onfinish = null; a.cancel(); }); runs = []; duo.classList.remove('fly-on', 'fly-hide');
+  rest(function () { if (st) return; quiet = false; wakeB(8); wakeD(8); });
 }
-function morph() {
-  var u = moving.matches ? -duo.getBoundingClientRect().top / (duo.offsetHeight / 2.5) : 9, f = clamp((u - SHR) / FAD), t = clamp(u / SHR);
-  if (f < 1 !== flying) flyState(f < 1); if (!flying) return;
-  t = t * t * (3 - 2 * t); var q = m1, n = 1 - t, s = 1 + (q.s - 1) * t, x = q.x * n + q.fx * t, y = q.y * n + q.fy * t;
-  var L = (q.l * t - x) / s, T = (q.t * t - y) / s, R = q.w - (q.W * n + q.r * t - x) / s, B = q.h - (q.V * n + q.b * t - y) / s, z = function (v) { return Math.max(0, v).toFixed(2) + 'px'; };
-  fly.style.transform = 'translate3d(' + x.toFixed(2) + 'px,' + y.toFixed(2) + 'px,0) scale(' + s.toFixed(5) + ')';
-  fly.style.clipPath = 'inset(' + z(T) + ' ' + z(R) + ' ' + z(B) + ' ' + z(L) + ' round ' + q.c.map(function (c) { return z(c * t / s); }).join(' ') + ')';
-  fly.style.opacity = (1 - f).toFixed(3);
-  var o = clamp((u - SHR * .82) / (SHR * .18 + FAD)).toFixed(3); side.forEach(function (e) { e.style.opacity = o; }); if (side.dev) side.dev.style.opacity = o; side.lit.style.opacity = o * LIT0;
+function play() {
+  if (st !== 1) return; st = 2; busy = true;
+  var im = fly.firstChild, go1 = false; function start() {
+    if (go1 || st !== 2) return; go1 = true; duo.classList.remove('fly-hide');
+    runs = [fly.animate([{ transform: fly.style.transform }, { transform: to1 }], { duration: D1, delay: D0, easing: 'cubic-bezier(.48,0,.14,1)', fill: 'both' })];
+    side.concat(side.dev || []).forEach(function (e) { runs.push(e.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 420, delay: D0 + D1 * .56, easing: 'ease-out', fill: 'both' })); });
+    runs.push(side.lit.animate([{ opacity: 0 }, { opacity: LIT0 }], { duration: 420, delay: D0 + D1 * .56, easing: 'ease-out', fill: 'both' }));
+    var e = fly.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 260, delay: D0 + D1 - 60, easing: 'linear', fill: 'both' }); runs.push(e); e.onfinish = land;
+  }
+  if (im.complete || !im.decode) start(); else { im.decode().then(start, start); setTimeout(start, 700); }
 }
 var LIT0 = +getComputedStyle(root).getPropertyValue('--lit') || .5;
-flySet(dc); var morphAsk = track(duo, morph); morph(); sun();
-dh.addEventListener('focusin', function () { if (flying) $('#duo').scrollIntoView(); });
-function scrollFit() { sunSize(); if (flying) flyMeasure(); morph(); sun(); }
+flySet(dc); arm(); sunDown(); scene('.duo', play, function () { land(); arm(); }); scene('.end', sunUp, sunDown);
+dh.addEventListener('focusin', land);
+var sw = root.clientWidth, sh = sky.offsetHeight;
+function scrollFit() {
+  if (!moving.matches) { land(); sunUp(); return; }
+  if (root.clientWidth === sw && sky.offsetHeight === sh) return; sw = root.clientWidth; sh = sky.offsetHeight; if (low) sunDown(); if (st === 1) flyMeasure(); else if (st === 2) land(); else if (duo.getBoundingClientRect().top > window.innerHeight) arm();
+}
 addEventListener('resize', function () { requestAnimationFrame(scrollFit); }); moving.addEventListener('change', scrollFit);
 var VS = '#version 300 es\nin vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
 var FS = '#version 300 es\nprecision highp float;out vec4 O;uniform vec2 S;uniform float D,gr,mag,dep,bend,soft;uniform vec4 G,tint;uniform vec3 bg,press;uniform vec4 fin;uniform float core;' +
