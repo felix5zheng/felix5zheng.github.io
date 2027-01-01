@@ -1,0 +1,52 @@
+<!doctype html>
+<!-- theme: custom (imokahhhh style) -->
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>遠端都ok 使用說明與隱私權政策</title>
+<meta name="description" content="遠端都ok 的使用說明、隱私權政策和開放原始碼授權。">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light;--color-paper:oklch(97.2% 0.006 82);--color-band:oklch(93.6% 0.011 76);--color-ink:oklch(19% 0.024 52);--color-ink-2:oklch(31% 0.018 54);--color-hairline:oklch(83% 0.011 70);--nav-glass:oklch(97.2% 0.006 82/.8);
+--font:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang TC","Helvetica Neue","Noto Sans TC",Arial,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--color-paper);color:var(--color-ink-2);font:17px/1.6 var(--font);letter-spacing:-.016em}
+nav{position:sticky;top:0;height:52px;display:flex;align-items:center;gap:12px;padding:0 max(22px,calc((100% - 1000px)/2));background:var(--nav-glass);-webkit-backdrop-filter:saturate(160%) blur(20px);backdrop-filter:saturate(160%) blur(20px);box-shadow:0 1px 0 var(--color-hairline)}
+nav img{width:28px;height:28px;border-radius:7px}h1{margin:0;font-size:19px;font-weight:600;color:var(--color-ink);letter-spacing:.012em}
+main{max-width:1044px;margin:0 auto;padding:52px 22px 90px;display:grid;grid-template-columns:1fr 1fr;gap:52px}
+@media(max-width:60rem){main{grid-template-columns:1fr}}
+section{min-width:0}h2{margin:0 0 28px;font-size:40px;line-height:1.1;font-weight:600;color:var(--color-ink);letter-spacing:-.022em}
+h3{margin:40px 0 12px;font-size:21px;font-weight:600;color:var(--color-ink)}p{margin:0 0 14px}ol{margin:0;padding-left:1.4em}li{margin-bottom:10px}
+a{color:var(--color-ink);text-underline-offset:3px;text-decoration-color:var(--color-hairline)}a:hover{text-decoration-color:var(--color-ink)}:focus-visible{outline:2px solid var(--color-ink);outline-offset:3px;border-radius:4px}
+footer{background:var(--color-band);border-top:1px solid var(--color-hairline);padding:28px max(22px,calc((100% - 1000px)/2));font-size:14px}
+</style>
+</head>
+<body>
+<nav><img src="icon.png" alt="" width="28" height="28"><h1>遠端都ok</h1></nav>
+<main>
+<section lang="zh-Hant">
+<h2>遠端都ok</h2>
+<h3>連不上時</h3>
+<ol><li>Mac 打開系統設定，進到一般、共享，打開螢幕共享。</li><li>在 App 按右上角的加號，填 Mac 的位址、登入名稱和開機密碼。</li><li>手機和 Mac 要在同一個網路。人在外面時，兩邊都連上同一個 VPN。</li><li>右鍵是兩指點一下。藍牙滑鼠要先打開 iPhone 的輔助觸控。</li></ol>
+<h3 id="privacy-zh-Hant">隱私權政策</h3>
+<p>遠端都ok 不收集任何資料。</p><p>你加入的電腦名稱、位址和使用者名稱只存在這支 iPhone。密碼存在 iPhone 的鑰匙圈，不會備份，也不會同步到其他裝置。</p><p>畫面、滑鼠和鍵盤只在這支 iPhone 和你的電腦之間直接傳送，不會經過我們，也沒有廣告和追蹤。</p><p>「附近」使用區域網路尋找打開螢幕共享的電腦。Face ID 由 iPhone 判斷，App 拿不到臉部資料。</p><p>刪除電腦會同時刪除它的密碼。刪除 App 前先刪除清單裡的電腦，密碼就會一起清掉。</p><p>在外面連線時，請搭配 VPN，不要把電腦的螢幕共享直接開放到網際網路。</p>
+<h3>開放原始碼</h3>
+<p>畫面解碼的一部分改寫自 Peet McKinney 的 <a href="https://github.com/peetinc/noVNC-ARD" rel="noopener noreferrer">noVNC-ARD</a>，依 <a href="https://mozilla.org/MPL/2.0/" rel="noopener noreferrer">Mozilla Public License 2.0</a> 授權。App 使用的版本在這裡：<a href="MVS.c">MVS.c</a></p>
+</section>
+<section lang="en">
+<h2>OK Remote</h2>
+<h3>If it does not connect</h3>
+<ol><li>On your Mac, open System Settings, then General, then Sharing, and turn on Screen Sharing.</li><li>In the app, tap the plus button and enter your Mac address, account name and login password.</li><li>Keep iPhone and Mac on the same network. When you are away, connect both to the same VPN.</li><li>Right click is a two-finger tap. For a Bluetooth mouse, turn on AssistiveTouch on iPhone first.</li></ol>
+<h3 id="privacy-en">Privacy Policy</h3>
+<p>OK Remote collects no data.</p><p>The computer names, addresses and user names you add stay on this iPhone. Passwords are kept in the iPhone keychain. They are not backed up or synced to other devices.</p><p>The picture, mouse and keyboard travel directly between this iPhone and your computer. Nothing passes through us, and there are no ads or tracking.</p><p>Nearby uses the local network to find computers with Screen Sharing turned on. Face ID is handled by iPhone, and the app never receives face data.</p><p>Deleting a computer also deletes its password. Before deleting the app, delete the computers in the list so their passwords are removed too.</p><p>When you are away from home, connect through a VPN. Do not expose Screen Sharing directly to the internet.</p>
+<h3>Open source</h3>
+<p>Part of the picture decoder is adapted from <a href="https://github.com/peetinc/noVNC-ARD" rel="noopener noreferrer">noVNC-ARD</a> by Peet McKinney, under the <a href="https://mozilla.org/MPL/2.0/" rel="noopener noreferrer">Mozilla Public License 2.0</a>. The version used in the app: <a href="MVS.c">MVS.c</a></p>
+</section>
+</main>
+<footer><a href="&#109;ailto:&#116;&#57;&#52;&#48;&#49;&#55;&#54;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#116;&#57;&#52;&#48;&#49;&#55;&#54;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a></footer>
+</body>
+</html>
